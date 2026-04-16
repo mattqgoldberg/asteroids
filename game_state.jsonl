@@ -1,10 +1,4 @@
-{"timestamp": "01:01:41.575", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720]}
-{"timestamp": "01:01:41.755", "elapsed_s": 1, "frame": 120, "screen_size": [1280, 720]}
-{"timestamp": "01:01:41.850", "elapsed_s": 1, "frame": 180, "screen_size": [1280, 720]}
-{"timestamp": "01:01:41.937", "elapsed_s": 1, "frame": 240, "screen_size": [1280, 720]}
-{"timestamp": "01:01:42.038", "elapsed_s": 1, "frame": 300, "screen_size": [1280, 720]}
-{"timestamp": "01:01:42.127", "elapsed_s": 1, "frame": 360, "screen_size": [1280, 720]}
-{"timestamp": "01:01:42.223", "elapsed_s": 1, "frame": 420, "screen_size": [1280, 720]}
-{"timestamp": "01:01:42.313", "elapsed_s": 1, "frame": 480, "screen_size": [1280, 720]}
-{"timestamp": "01:01:42.449", "elapsed_s": 1, "frame": 540, "screen_size": [1280, 720]}
-{"timestamp": "01:01:42.593", "elapsed_s": 2, "frame": 600, "screen_size": [1280, 720]}
+{"timestamp": "14:21:36.305", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": -76.8}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": -76.8}]}}
+{"timestamp": "14:21:37.326", "elapsed_s": 2, "frame": 120, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [580.05, 326.2], "vel": [0.0, 0.0], "rad": 20, "rot": -286.2}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [580.05, 326.2], "vel": [0.0, 0.0], "rad": 20, "rot": -286.2}]}}
+{"timestamp": "14:21:38.343", "elapsed_s": 3, "frame": 180, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [596.75, 224.54], "vel": [0.0, 0.0], "rad": 20, "rot": -87.6}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [596.75, 224.54], "vel": [0.0, 0.0], "rad": 20, "rot": -87.6}]}}
+{"timestamp": "14:21:39.361", "elapsed_s": 4, "frame": 240, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [725.84, 224.43], "vel": [0.0, 0.0], "rad": 20, "rot": -5.4}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [725.84, 224.43], "vel": [0.0, 0.0], "rad": 20, "rot": -5.4}]}}
